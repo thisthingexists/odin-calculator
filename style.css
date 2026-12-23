@@ -3,6 +3,8 @@ body {
     margin: 0;
     display: flex;
     flex-direction: column;
+    background-color: black;
+    gap: 100px;
 }
 
 .header {
@@ -12,8 +14,78 @@ body {
     justify-content: center;
     font-size: 36px;
     font-weight: 700;
+    color: brown;
 }
 
 .container {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: aqua;
+    margin: auto;
+    gap: 10px 5px;
+    border-radius: 12px;
+    box-sizing: border-box;
 }
+
+#display{
+    background-color: gray;
+    font-size: 36px;
+    margin-top: 5px;
+    padding: 5px;
+
+}
+
+.numbers{
+    display: flex;
+    flex-direction: row;
+    gap: 13px;
+    margin: 10px;
+}
+
+.operations{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin: 10px;
+}
+
+.main-btn{
+    display: flex;
+    flex-direction: row;
+    gap: 55px;
+    margin: 10px;
+}
+
+#eql,
+#divd,
+#plus,
+#minus,
+#product,
+#one,
+#two,
+#three,
+#four,
+#five,
+#six,
+#seven,
+#eight,
+#nine,
+#zero {
+    padding: 12px 24px;
+    font-size: 16px;
+    background-color: blueviolet ;
+    color: crimson;
+    border-radius: 8px;
+}
+
+#ac,
+#del {
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+
